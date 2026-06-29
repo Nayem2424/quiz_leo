@@ -1,0 +1,21 @@
+# PHP / web app
+/vendor/
+node_modules/
+*.log
+*.cache
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Environment files
+a.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# Local uploads and temporary files
+uploads/*

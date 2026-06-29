@@ -14,13 +14,16 @@ QuizLeo is a PHP/MySQL web application for creating, managing, and taking online
 - PHP
 - MySQL
 - HTML, CSS, and JavaScript
-- XAMPP/WAMP/LAMP/MAMP for local development
+- XAMPP for local development
 
 ## Requirements
 - PHP 7.4 or higher
 - MySQL database
 - Apache web server
-- XAMPP, WAMP, or similar local stack
+- XAMPP
+
+## Live Demo
+- Visit: https://quizleo.free.nf/
 
 ## Setup Instructions
 1. Place the project in your web server root, such as htdocs/quiz_leo.
@@ -36,9 +39,3 @@ QuizLeo is a PHP/MySQL web application for creating, managing, and taking online
 - assets/ - CSS and JavaScript files
 - uploads/ - Uploaded files and media
 
-## Notes
-- The project uses a local MySQL configuration by default.
-- For deployment, update the database connection details in config/db.php.
-
-## License
-This project is provided as-is for learning and development purposes.
